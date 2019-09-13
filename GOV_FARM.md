@@ -13,5 +13,13 @@ When PR/PO/EX is confirmed, budget commitment will occur.
   - PR/PO/EX commitment
 
 Budget Management
-
-* 
+* Ability to setup budget lock level, based on, i.e.,
+  * Analytic Account (project/costcenter)
+  * Combination of Activity (account code) and Analytic
+* Budget Commitment for cases
+  * PR, PO, EX
+  * AV, Clearing
+  * SO
+* Budget Control Sheet
+* Budget Transfer
+* Budget Carry Forward
