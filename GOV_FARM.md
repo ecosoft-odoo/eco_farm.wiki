@@ -15,7 +15,12 @@ Technical
 - Allow using sudo() when running reports (avail in v13)
 - Thai Datetime Format (i..e,  31/12/2561, 31 ธันวาคม 2561)
 - Ability to suspend system for maintenance (only admin can access)
-- Ability to mock user rights without login
+- Ability to mock user rights without relogin
+- Update specific module without update all chained module (i.e., solt_odoo_update)
+- Multiple doc search in search field by using comma to separate (i.e., CINV-1001,CINV-1002)
+
+**Low priority**
+- Dynamic Tree View
 
 Accounting
 ===
