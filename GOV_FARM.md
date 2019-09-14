@@ -4,7 +4,7 @@ Technical
 ===
 - Database audit log
 - Auditing user - user based on specific role, but readonly to all models
-- Queue job for,
+- Queue job for heavy duty task
   - Offline reporting
   - Offline processes
 
