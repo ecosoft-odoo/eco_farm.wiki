@@ -11,6 +11,8 @@ Technical
 - Mass User Management
   - Meta Group (group of groups)
   - Access Right allocation matrix
+- Improved Name Search
+- Allow using sudo() when running reports (avail in v13)
 
 Accounting
 ===
