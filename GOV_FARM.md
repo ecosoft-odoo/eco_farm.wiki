@@ -20,7 +20,7 @@ Technical
 - Multiple doc search in search field by using comma to separate (i.e., CINV-1001,CINV-1002)
 
 **Low priority**
-- Dynamic Tree View
+- Dynamic Tree View, allowing user to select column to display on the fly.
 
 Accounting
 ===
