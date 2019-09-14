@@ -1,3 +1,5 @@
+In addition to Odoo standard, following are expected feature for Thai-Government
+
 Accounting
 ===
 - Thai Localization (Taxes, WHT, etc.)
