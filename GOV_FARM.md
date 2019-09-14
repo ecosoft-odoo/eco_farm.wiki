@@ -8,7 +8,6 @@ Accounting
 - Account Document Cancel Reversal
 - Link with eTax Invoice
 
-
 Budgeting
 ===
 
@@ -32,7 +31,8 @@ Budget Management
 
 Procurement
 ===
-- Link with eGP ?
+- Purchase Request/Expense's Approval Workflow Engine (to be customized on procurement rules)
+- Link with eGP ???
 
 For NSTDA
 ===
