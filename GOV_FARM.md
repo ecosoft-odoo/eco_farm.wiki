@@ -1,6 +1,10 @@
-Procurement
+Accounting
 ===
-
+- Thai Localization (Taxes, WHT, etc.)
+- Advance Clearing
+- Petty Cash
+- Account Document Cancel Reversal
+- Link with eTax Invoice
 
 
 Budgeting
@@ -23,3 +27,11 @@ Budget Management
 * Budget Control Sheet
 * Budget Transfer
 * Budget Carry Forward
+
+Procurement
+===
+- Link with eGP ?
+
+For NSTDA
+===
+- Everything by Operating Units (ศูนย์แห่งชาติ)
