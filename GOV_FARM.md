@@ -1,5 +1,13 @@
 In addition to Odoo standard, following are expected feature for Thai-Government
 
+Technical
+===
+- Database audit log
+- Auditing user - user based on specific role, but readonly to all models
+- Queue job for,
+  - Offline reporting
+  - Offline processes
+
 Accounting
 ===
 - Thai Localization (Taxes, WHT, etc.)
@@ -7,6 +15,8 @@ Accounting
 - Petty Cash
 - Account Document Cancel Reversal
 - Link with eTax Invoice
+- Bank statement reconcile
+- Currency rate sync with Thai Banks (i.e., BOT)
 
 Budgeting
 ===
