@@ -7,6 +7,10 @@ Technical
 - Queue job for heavy duty task
   - Offline reporting
   - Offline processes
+  - Offline importing
+- Mass User Management
+  - Meta Group (group of groups)
+  - Access Right allocation matrix
 
 Accounting
 ===
