@@ -6,7 +6,7 @@ Accounting
 - Advance Clearing
 - Petty Cash
 - Account Document Cancel Reversal
-- Link with eTax Invoice
+- Integration with eTax Invoice
 - Bank statement reconcile
 - Currency rate sync with Thai Banks (i.e., BOT)
 - Easy way to do reconciliation, or to know what is to be reconciled
