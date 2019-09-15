@@ -78,7 +78,5 @@ Technical
 - Take into account Thai Public holiday when calculate dates, i.e., due date
 - Approval Workflow Engine
 - Thai amount in text
-
-**Low priority**
 - Dynamic Tree View, allowing user to select column to display on the fly.
 - Improved Name Search, i..e, for multiple field, multiple lang
