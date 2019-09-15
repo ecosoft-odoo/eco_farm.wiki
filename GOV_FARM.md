@@ -11,13 +11,16 @@ Technical
 - Mass User Management
   - Meta Group (group of groups)
   - Access Right allocation matrix
-- Improved Name Search
+- Improved Name Search, i..e, for multiple field, multiple lang
 - Allow using sudo() when running reports (avail in v13)
 - Thai Datetime Format (i..e,  31/12/2561, 31 ธันวาคม 2561)
 - Ability to suspend system for maintenance (only admin can access)
 - Ability to mock user rights without relogin
 - Update specific module without update all chained module (i.e., solt_odoo_update)
 - Multiple doc search in search field by using comma to separate (i.e., CINV-1001,CINV-1002)
+- Take into account Thai Public holiday when calculate dates, i.e., due date
+- Approval Workflow Engine
+- Thai amount in text
 
 **Low priority**
 - Dynamic Tree View, allowing user to select column to display on the fly.
@@ -31,15 +34,23 @@ Accounting
 - Link with eTax Invoice
 - Bank statement reconcile
 - Currency rate sync with Thai Banks (i.e., BOT)
+- Easy way to do reconciliation, or to know what is to be reconciled
+- Account Move Interface, to accept account moves from other system
+- Bank Account Money Transfer
+- Debt Transfer from one partner to another
+
+**Low priority**
+- account.move's source document
+- Everything by Operating Units (ศูนย์แห่งชาติ)
+- Penalty, i.e., Late Payment, Late Delivery
+- Salary Expense
+- Loan Installment, Loan Receivable
+- My Project
+- Source of Fund and Rules
+- Project Fund's Bank Checking
 
 Budgeting
 ===
-
-### Budget Commitment
-
-When PR/PO/EX is confirmed, budget commitment will occur.
-
-  - PR/PO/EX commitment
 
 Budget Management
 * Ability to setup budget lock level, based on, i.e.,
@@ -53,11 +64,22 @@ Budget Management
 * Budget Transfer
 * Budget Carry Forward
 
+**Low priority**
+
+- Budget Internal Charge
+- Chart fields (multi dimension org structure)
+- Different Budget Structure - Investment Asset, Investment Construction, etc.
+
 Procurement
 ===
 - Purchase Request/Expense's Approval Workflow Engine (to be customized on procurement rules)
 - Link with eGP ???
+- Stock Request, Stock Transfer, with Approval Workflow
+- Cash on Delivery
 
-For NSTDA
-===
-- Everything by Operating Units (ศูนย์แห่งชาติ)
+**Low priority**
+- Split Quotation / Purchase
+- Detailed procurement rules, i.e., committee, small amount, attachments, workflows, etc.
+- Purchase Work Acceptance process
+- Purchase Billing process
+
