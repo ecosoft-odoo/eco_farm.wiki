@@ -13,6 +13,7 @@ Accounting
 - Account Move Interface, to accept account moves from other system
 - Bank Account Money Transfer
 - Debt Transfer from one partner to another
+- Fixed Asset, AIT, AUC, Asset Transfer/Adjustment ?
 
 **Low priority**
 - account.move's source document
